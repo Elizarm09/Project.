@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register-form</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #register-form {
+            display: none; /* Ocultar el formulario inicialmente */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Student Register-form</h1>
+        <h2>Are you ready to start this adventure?</h2>
+        <button id="go-ahead-btn">Go Ahead!</button>
+
+        <form id="register-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="course">Course:</label>
+            <input type="text" id="course" required>
+
+            <label for="nivel">Level:</label>
+            <select id="nivel" required>
+                <option value="choose">Choose </option>
+                <option value="B1">B1</option>
+                <option value="B1+">B1+</option>
+                <option value="B2">B2</option>
+            </select>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" required>
+
+            <button type="submit">Continue</button>
+        </form> <br><br>
+
+        <a href="login.html">¿Are you already part of this adventure?</a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById("go-ahead-btn").addEventListener("click", function() {
+            document.getElementById("register-form").style.display = "block"; // Mostrar el formulario
+            this.style.display = "none"; // Ocultar el botón
+            this.previousElementSibling.style.display = "none"; // Ocultar el mensaje
+        });
+    </script>
+</body>
+</html>
